@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /muestras/
+
+Sitemap: https://day7studio.es/sitemap.xml
